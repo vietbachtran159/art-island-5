@@ -1,0 +1,16 @@
+﻿STT,Vai trò,Tệp,Giao diện,CRUD,Chức năng chính
+1,Khách,visitor-art-overview.html,Khóa học,R,Giới thiệu 8 đảo
+2,Khách,visitor-gallery-preview.html,Triển lãm,R,Xem tranh công khai
+3,Khách,visitor-art-feedback.html,Góp ý,C/R,Đề xuất chủ đề
+4,Học sinh,student-dashboard.html,Góc học tập,R,Tiến độ và điểm
+5,Học sinh,student-canvas.html,Xưởng vẽ,C/R/U,Vẽ và xuất PNG
+6,Học sinh,student-gallery.html,Tranh của em,C/R/U/D,Quản lý và chia sẻ tranh
+7,Học sinh,student-submission.html,Nộp bài,C/R/U,Nộp và cập nhật bài
+8,Giáo viên,teacher-dashboard.html,Tổng quan lớp,R,Thống kê bài nộp
+9,Giáo viên,teacher-theory-manage.html,Bài giảng,C/R/U/D,Soạn bài học
+10,Giáo viên,teacher-assignment.html,Đề vẽ,C/R/U/D,Hạn và tiêu chí
+11,Giáo viên,teacher-grading.html,Chấm bài,R/U,Điểm và nhận xét
+12,Giáo viên,teacher-class-analysis.html,Kết quả lớp,R,Báo cáo lớp
+13,Quản trị viên,admin-dashboard.html,Hệ thống,R,Theo dõi dữ liệu
+14,Quản trị viên,admin-user-management.html,Tài khoản và lớp,C/R/U/D,Hồ sơ và lớp
+15,Quản trị viên,admin-catalog-config.html,Danh mục,C/R/U/D,Chủ đề và chất liệu
